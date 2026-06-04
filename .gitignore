@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Model files (HF Spaces needs .pth for deployment)
+# Remove the # below to exclude from GitHub:
+# models/*.pth
+models/*.pt
+!models/.gitkeep
+
+# Database
+*.db
+*.sqlite
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+
+# Dataset (large, download separately)
+dataset/trashnet/*
+!dataset/trashnet/.gitkeep
+dataset/train/*
+!dataset/train/.gitkeep
+dataset/val/*
+!dataset/val/.gitkeep
+dataset/test/*
+!dataset/test/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# trssssssshnet repo (separate clone)
+trashnet/
+
+# Temp
+temp_upload.jpg
