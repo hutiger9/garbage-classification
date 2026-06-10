@@ -14,6 +14,7 @@ pinned: false
 基于深度学习的垃圾分类识别系统，支持 6 类垃圾（塑料、纸板、纸张、玻璃、金属、其他垃圾）的图像识别，并提供投放指南、环保积分和排行榜功能。
 
 **[GitHub 仓库](https://github.com/hutiger9/garbage-classification)**
+**[在线演示 (Hugging Face Spaces)](https://huggingface.co/spaces/hutiger/garbage-classification)** — 免费实例长时间无访问会进入休眠，首次加载约需 30–60 秒自动唤醒
 
 ## 技术栈
 

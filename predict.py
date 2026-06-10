@@ -44,7 +44,7 @@ class GarbageClassifier:
         if not path.exists():
             raise FileNotFoundError(f"模型文件不存在: {model_path}\n请先运行 train.py 训练模型")
 
-        checkpoint = torch.load(model_path, map_location=self.device, weights_only=True)
+        checkpoint = torch.load(model_path, map_location=self.device, weights_only=False)
         model.load_state_dict(checkpoint["model_state_dict"])
         model = model.to(self.device)
         print(f"✓ 模型加载成功 ({model_path})")
